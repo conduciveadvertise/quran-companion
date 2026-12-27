@@ -13,36 +13,36 @@ export const hairline = StyleSheet.hairlineWidth;
 // Hex mirror of the RGB channels in global.css — change a token in both places.
 export const palette = {
   light: {
-    background: "#f2f2f7",
-    foreground: "#000000",
-    card: "#ffffff",
-    cardForeground: "#000000",
-    primary: "#0040dd",
+    background: "#f7f3ea",
+    foreground: "#1c1a15",
+    card: "#fdfbf5",
+    cardForeground: "#1c1a15",
+    primary: "#0e5a45",
     primaryForeground: "#ffffff",
-    secondary: "#e5e5ea",
-    secondaryForeground: "#000000",
-    muted: "#e5e5ea",
-    mutedForeground: "#5c5c61",
-    destructive: "#d70015",
+    secondary: "#e9e4d9",
+    secondaryForeground: "#1c1a15",
+    muted: "#e9e4d9",
+    mutedForeground: "#666053",
+    destructive: "#b3261e",
     destructiveForeground: "#ffffff",
-    border: "#e7e7e8",
-    input: "#e5e5ea",
+    border: "#e0dacd",
+    input: "#e9e4d9",
   },
   dark: {
-    background: "#000000",
-    foreground: "#ffffff",
-    card: "#1c1c1e",
-    cardForeground: "#ffffff",
-    primary: "#409cff",
-    primaryForeground: "#000000",
-    secondary: "#2c2c2e",
-    secondaryForeground: "#ffffff",
-    muted: "#2c2c2e",
-    mutedForeground: "#98989d",
-    destructive: "#ff453a",
-    destructiveForeground: "#000000",
-    border: "#38383a",
-    input: "#2c2c2e",
+    background: "#0c1512",
+    foreground: "#efeae0",
+    card: "#14201c",
+    cardForeground: "#efeae0",
+    primary: "#5fc3a0",
+    primaryForeground: "#06241b",
+    secondary: "#1d2a26",
+    secondaryForeground: "#efeae0",
+    muted: "#1d2a26",
+    mutedForeground: "#a29f94",
+    destructive: "#ff6b5e",
+    destructiveForeground: "#1a0000",
+    border: "#26332f",
+    input: "#1d2a26",
   },
 } as const;
 
@@ -88,3 +88,16 @@ export const navigationThemes: Record<ColorScheme, Theme> = {
   light: navigationTheme("light", DefaultTheme),
   dark: navigationTheme("dark", DarkTheme),
 };
+
+// The app's idea: an open mushaf — green cover, gold roundels, ink on page paper. Motion verb: turn.
+// `cover` is the bound book the person picks up again; `gold` is only ever the ayah roundel and its progress.
+export const brand = {
+  light: { cover: "#0e5a45", onCover: "#f7f3ea", onCoverMuted: "#bfd6cc", gold: "#a07c22", coverGold: "#e2c477", coverTrack: "#2c7460", shadow: "0 8px 18px rgba(14, 90, 69, 0.22)", wash: "rgba(14, 90, 69, 0.07)", float: "0 6px 20px rgba(28, 26, 21, 0.14)" },
+  dark: { cover: "#15463a", onCover: "#efeae0", onCoverMuted: "#a9c4b9", gold: "#d4b25e", coverGold: "#e2c477", coverTrack: "#2a6152", shadow: "0 0 0 1px rgba(255, 255, 255, 0.09)", wash: "rgba(95, 195, 160, 0.10)", float: "0 0 0 1px rgba(255, 255, 255, 0.10)" },
+} as const;
+
+export function useBrand() {
+  return brand[useAppColorScheme()];
+}
+
+export const ARABIC_FONT = "AmiriQuran_400Regular";
