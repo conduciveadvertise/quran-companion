@@ -1,0 +1,36 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "info": {
+      "en-US": {
+        "title": "Noor Quran: Read & Listen",
+        "subtitle": "Prayer Times, Qibla, Dhikr",
+        "description": "Keep the Quran close throughout your day.\n\nNoor Quran brings together reading, recitation, and daily worship in one calm, focused place. Open a surah and read the Arabic text in a clear, beautiful script, then listen to the recitation when you want to follow along.\n\nStart each day with the verse of the day. Save the verses that move you and return to them whenever you like. Looking for something specific? Search is built in.\n\nStay on schedule with prayer times for your city or your current location. See which prayer is next, and find the direction of the Qibla from wherever you are.\n\nMake space for remembrance with the dhikr section, and adjust reading, recitation, and prayer time preferences in settings so the app fits the way you worship.\n\nSimple, quiet, and made to help you stay connected.",
+        "keywords": [
+          "surah",
+          "verse",
+          "recitation",
+          "salah",
+          "adhan",
+          "muslim",
+          "islam",
+          "arabic",
+          "tasbih",
+          "audio",
+          "mosque",
+          "ayah"
+        ],
+        "promoText": ""
+      }
+    }
+  },
+  "play": {
+    "info": {
+      "en-US": {
+        "title": "Noor Quran: Read & Listen",
+        "shortDescription": "Read the Quran, hear recitation, check prayer times and find the Qibla.",
+        "fullDescription": "Noor Quran is a calm, focused companion for daily worship. It brings Quran reading, recitation, prayer times, Qibla direction, and dhikr together in a single app.\n\nRead the Quran\nOpen any surah and read the Arabic text in a clear, elegant script. Each day begins with a verse of the day, offering a short moment of reflection. Built-in search helps you find the passage you are looking for, and you can save favorite verses to revisit later.\n\nListen to recitation\nFollow along with audio recitation while you read. Reading and recitation preferences can be adjusted in settings, so the experience suits your own pace.\n\nPrayer times and Qibla\nChoose your city or use your location to see accurate prayer times and the next prayer at a glance. The Qibla feature points you toward the Kaaba wherever you happen to be, whether at home or traveling.\n\nDhikr\nA dedicated dhikr section makes it easy to keep up your remembrance throughout the day.\n\nSaved verses\nBookmark the ayahs that matter most to you and find them together in one place, ready whenever you want to return to them.\n\nDesigned to be simple and quiet, the app keeps the focus on the words and on your routine. Download it to bring reading, listening, and prayer reminders into one peaceful space."
+      }
+    }
+  }
+}
