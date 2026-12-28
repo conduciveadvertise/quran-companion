@@ -45,7 +45,8 @@
       ]
     ],
     "android": {
-      "package": "app.p23377902bc69433e8bb5b6f8123a8383"
+      "package": "app.p23377902bc69433e8bb5b6f8123a8383",
+      "versionCode": 2
     }
   }
 }
